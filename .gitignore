@@ -1,0 +1,6 @@
+.claude
+.env
+.dev.vars
+.cloudflare
+dist
+node_modules
